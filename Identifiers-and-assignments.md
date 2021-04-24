@@ -16,5 +16,5 @@ we shouldn't suggest anything<br>
 If we have  <br>
 <pre>int x; </pre>
 and
-<pre< x = 1 + 2; </pre>
+<pre> x = 1 + 2; </pre>
 is used in a block with a lower scope, we shouldn't suggest anything<br>
