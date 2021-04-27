@@ -13,6 +13,6 @@ try {
 catch(IOException  e){
 
 }
-catch(UnmodifiableClassException){
+catch(UnmodifiableClassException e){
 
 }
