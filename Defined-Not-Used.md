@@ -18,7 +18,7 @@ private int miniMethod(int x, int y, int z) {
  return a;
 } 
 </pre>
-we should suggest to remove z <br>
+we suggest to remove z <br>
 ### Case 3:
 If we have  <br>
 <pre>
