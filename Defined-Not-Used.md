@@ -3,7 +3,7 @@ If we have  <br>
 <pre>{
  int x; 
 }
-</pre> <br> or <br>
+</pre> or <br>
 <pre>{
  int x = 5; 
 }
