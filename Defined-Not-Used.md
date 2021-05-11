@@ -8,7 +8,7 @@ or
  int x = 5; 
 }
 </pre>
-x not used in block anywhere
+x not used in block anywhere <br>
 we suggest to remove x <br>
 ### Case 2:
 If we have  <br>
