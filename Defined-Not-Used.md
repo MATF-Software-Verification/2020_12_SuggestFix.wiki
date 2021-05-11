@@ -2,9 +2,9 @@
 If we have  <br>
 <pre>{
  int x; 
-}
-</pre> or <br>
-<pre>{
+} 
+or 
+{
  int x = 5; 
 }
 </pre>
