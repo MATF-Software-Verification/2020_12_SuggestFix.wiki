@@ -31,5 +31,5 @@ public List<Integer> getArticles() {
     return articles;
 }
 </pre> <br>
-We suggest user to change method type to: Optional/<T\> (e.g. Optional<List<Integer>>) <br>
+We suggest user to change method type to: Optional\<T\> (e.g. Optional<List<Integer>>) <br>
 and to change return statement to Optional.ofNullable(return value) (e.g. return Optional.ofNullable(articles))
