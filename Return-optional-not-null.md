@@ -1,0 +1,1 @@
+[Java practices - Return optional not null](http://www.javapractices.com/topic/TopicAction.do?Id=279&fbclid=IwAR2b7wLUuWn5nsWeEnEr5iCeC9OyEKBdNWDU2OFtWy-pjvUQpYA11XCn-T0)
