@@ -8,6 +8,7 @@ If you need to concatenate inside a loop, you need to manually apply StringBuild
 So if we have:
 ```
 String example = "Numbers: ";
+    ...
 for (int i = 1; i < 10; i++) {
     example = example + i;
 }
@@ -15,11 +16,29 @@ for (int i = 1; i < 10; i++) {
 
 we should suggest:
 ```
-StringBuilder builder = new StringBuilder("Numbers: ");
+StringBuilder builder = new StringBuilder(example);
 for (int i = 1; i < 20; i++) {
     builder.append(i);
 }
-String example = builder.toString();
+example = builder.toString();
+```
+
+Or if we have:
+```
+String example = "Dots: ";
+    ...
+while (example.length() < 20) {
+    example = example + ".";
+}
+```
+
+we should suggest:
+```
+StringBuilder builder = new StringBuilder(example);
+while (example.length() < 20) {
+	builder.append(".");
+}
+example = builder.toString();
 ```
 
 But if we have something like:
