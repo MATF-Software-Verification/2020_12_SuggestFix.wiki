@@ -1,3 +1,5 @@
+Programmers have bad practice of not covering all exception cases in try blocks. All of them are handled by base Exception class in most higher programming languages. They should be splitted by excpetion types.
+
 If we have:
 ```
 try {
